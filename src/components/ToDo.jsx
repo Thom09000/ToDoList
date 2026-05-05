@@ -4,23 +4,25 @@ function ListElement({todo, date}) {
   </li>;
 };
 
-function Todo({data}){
-    console.log(Array.isArray(data));
-    const TEST = data;
+function Todo({ data }) {
     return (
         <article>
             <ul>
-                {TEST.map((element,index)=>{
-                    return(
-                        <ListElement 
-                        todo={element.todo}
-                        date={element.date}
-                        />  
+                {data.map((todo, index) => (
+                    todo.checked ? (
+                        <li key={index} className="green">
+                            <input type="checkbox" defaultChecked />
+                            {todo.name} - {todo.date}
+                        </li>
+                    ) : (
+                        <li key={index} className="orange">
+                            {todo.name} - {todo.date}
+                        </li>
                     )
-                })}
+                ))}
             </ul>
         </article>
-    )
-};
+    );
+}
 
 export default Todo;

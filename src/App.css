@@ -1,3 +1,10 @@
+.green {
+  background-color: greenyellow;
+}
+.orange {
+  background-color: orange;
+}
+
 .counter {
   font-size: 16px;
   padding: 5px 10px;
