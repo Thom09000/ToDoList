@@ -1,9 +1,45 @@
 .green {
   background-color: greenyellow;
+    overlay:auto;
+
 }
 .orange {
   background-color: orange;
 }
+
+@keyframes animatext {
+  25%,
+  75% {
+    scale: 100%;
+  }
+
+  50% {
+    scale: 110%;
+    color: rgb(243, 255, 255);
+    filter : brightness(220%);
+  }
+}
+
+.green:hover {
+  background-color: rgb(122, 153, 77);
+  color: rgb(243, 247, 226);
+  filter : brightness(150%);
+  animation-name: animatext;
+  animation-duration: 0.03s, 0.04s;
+  animation-iteration-count: 2, 1;
+
+}
+.orange:hover {
+  background-color: rgb(233, 134, 54);
+  color: rgb(240, 236, 221);
+
+  filter : brightness(150%);
+  animation-duration: 3s;
+  animation-name: animatext;
+  animation-duration: 0.03s, 0.04s;
+  animation-iteration-count: 2, 1;
+
+
 
 .counter {
   font-size: 16px;
