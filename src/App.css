@@ -1,9 +1,17 @@
-.green {
+.green{
+  background-color: yellowgreen;
+}
+
+.orange {
+  background-color: orange;
+}
+
+/* li.green {
   background-color: greenyellow;
     overlay:auto;
 
 }
-.orange {
+li.orange {
   background-color: orange;
 }
 
@@ -38,7 +46,7 @@
   animation-name: animatext;
   animation-duration: 0.03s, 0.04s;
   animation-iteration-count: 2, 1;
-
+}
 
 
 .counter {
@@ -224,4 +232,4 @@
     right: 0;
     border-right-color: var(--border);
   }
-}
+} */
